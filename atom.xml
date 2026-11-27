@@ -6,7 +6,15 @@
   </author>
   <id>https://filipvanlaenen.github.io/walloon_polls</id>
   <title>All Registered Polls for the Walloon Parliament</title>
-  <updated>2026-09-18T22:56:03.537784+02:00</updated>
+  <updated>2026-11-24T21:30:30.425599+01:00</updated>
+  <entry>
+    <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><ul><li>Parti du Travail de Belgique: 15.3–21.5%, 12–18 seats</li><li>Parti Socialiste: 23.7–30.8%, 20–27 seats</li><li>Les Engagés: 13.3–19.2%, 11–15 seats</li><li>Chez Nous: 1.8–4.5%, 0–3 seats</li><li>DéFI: 1.7–4.3%, 0 seats</li><li>Mouvement Réformateur: 16.1–22.4%, 13–20 seats</li><li>Ecolo: 6.2–10.7%, 3–8 seats</li></ul></div></content>
+    <id>https://filipvanlaenen.github.io/walloon_polls/2026-11-16-Dedicated.html</id>
+    <link href="https://filipvanlaenen.github.io/walloon_polls/2026-11-16-Dedicated.html"/>
+    <title>Opinion Poll by Dedicated for LN24, 5–16 November 2026</title>
+    <updated>2026-11-24T21:30:30.425599+01:00</updated>
+    <dc:date>2026-11-24T21:30:30.425599+01:00</dc:date>
+  </entry>
   <entry>
     <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><ul><li>Parti du Travail de Belgique: 16.6–21.4%, 13–16 seats</li><li>Parti Socialiste: 26.2–31.8%, 21–26 seats</li><li>Les Engagés: 15.3–20.1%, 12–15 seats</li><li>Chez Nous: 1.9–4.0%, 0–2 seats</li><li>DéFI: 1.9–3.9%, 0 seats</li><li>Mouvement Réformateur: 17.9–22.9%, 13–19 seats</li><li>Ecolo: 7.3–10.8%, 4–8 seats</li></ul></div></content>
     <id>https://filipvanlaenen.github.io/walloon_polls/2026-09-15-Ipsos.html</id>
@@ -47,5 +55,5 @@
     <updated>2026-01-20T22:11:22.133924+01:00</updated>
     <dc:date>2026-01-20T22:11:22.133924+01:00</dc:date>
   </entry>
-  <dc:date>2026-09-18T22:56:03.537784+02:00</dc:date>
+  <dc:date>2026-11-24T21:30:30.425599+01:00</dc:date>
 </feed>
