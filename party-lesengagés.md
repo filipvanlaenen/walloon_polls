@@ -10,7 +10,8 @@ Last result: **20.6%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 17.6% | 16.1–19.2% | 15.7–19.6% | 15.3–20.1% | 14.7–20.8% |
+| N/A | [Poll Average](average.html) | 17.0% | 14.9–18.8% | 14.3–19.3% | 13.8–19.8% | 12.8–20.6% |
+| [5–16 November 2026](2026-11-16-Dedicated.html) | Dedicated <br> LN24 | 16.1% | 14.3–18.1% | 13.7–18.7% | 13.3–19.2% | 12.5–20.2% |
 | [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 17.6% | 16.1–19.2% | 15.7–19.6% | 15.3–20.1% | 14.6–20.9% |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 20.2% | 18.6–21.9% | 18.2–22.3% | 17.8–22.8% | 17.1–23.6% |
 | [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 18.6% | 17.5–19.8% | 17.2–20.2% | 16.9–20.5% | 16.4–21.1% |
@@ -29,15 +30,17 @@ The following table shows the probability mass function per percentage block of 
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 12.5–13.5% | 0% | 100% |  |
-| 13.5–14.5% | 0.4% | 100% |  |
-| 14.5–15.5% | 3% | 99.6% |  |
-| 15.5–16.5% | 15% | 96% |  |
-| 16.5–17.5% | 29% | 81% |  |
-| 17.5–18.5% | 30% | 52% | Median |
-| 18.5–19.5% | 16% | 22% |  |
-| 19.5–20.5% | 5% | 6% |  |
-| 20.5–21.5% | 0.9% | 0.9% | Last Result |
+| 10.5–11.5% | 0% | 100% |  |
+| 11.5–12.5% | 0.2% | 100% |  |
+| 12.5–13.5% | 2% | 99.7% |  |
+| 13.5–14.5% | 5% | 98% |  |
+| 14.5–15.5% | 12% | 93% |  |
+| 15.5–16.5% | 21% | 81% |  |
+| 16.5–17.5% | 25% | 60% | Median |
+| 17.5–18.5% | 21% | 35% |  |
+| 18.5–19.5% | 10% | 14% |  |
+| 19.5–20.5% | 3% | 4% |  |
+| 20.5–21.5% | 0.6% | 0.6% | Last Result |
 | 21.5–22.5% | 0.1% | 0.1% |  |
 | 22.5–23.5% | 0% | 0% |  |
 
@@ -50,7 +53,8 @@ Last result: **17** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 15 | 13–15 | 13–15 | 12–15 | 11–16 |
+| N/A | [Poll Average](average.html) | 14 | 13–15 | 12–15 | 11–15 | 10–17 |
+| [5–16 November 2026](2026-11-16-Dedicated.html) | Dedicated <br> LN24 | 14 | 12–15 | 12–15 | 11–15 | 10–18 |
 | [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 15 | 13–15 | 13–15 | 12–15 | 11–16 |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 15 | 15–18 | 15–19 | 15–20 | 14–20 |
 | [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 15 | 15–17 | 15–18 | 14–18 | 14–19 |
@@ -71,16 +75,19 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 10 | 0.1% | 100% |  |
-| 11 | 0.5% | 99.9% |  |
-| 12 | 2% | 99.4% |  |
-| 13 | 23% | 97% |  |
-| 14 | 21% | 75% |  |
-| 15 | 53% | 54% | Median |
-| 16 | 0.6% | 0.9% |  |
-| 17 | 0.1% | 0.4% | Last Result |
-| 18 | 0.2% | 0.3% |  |
-| 19 | 0.1% | 0.1% |  |
-| 20 | 0% | 0% |  |
+| 8 | 0.1% | 100% |  |
+| 9 | 0.1% | 99.9% |  |
+| 10 | 0.6% | 99.8% |  |
+| 11 | 2% | 99.1% |  |
+| 12 | 5% | 97% |  |
+| 13 | 28% | 92% |  |
+| 14 | 17% | 64% | Median |
+| 15 | 45% | 47% |  |
+| 16 | 0.9% | 2% |  |
+| 17 | 0.2% | 0.7% | Last Result |
+| 18 | 0.3% | 0.5% |  |
+| 19 | 0.1% | 0.2% |  |
+| 20 | 0.1% | 0.1% |  |
+| 21 | 0% | 0% |  |
 
 
