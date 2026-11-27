@@ -8,7 +8,37 @@
     <title>All Registered Polls for the Walloon Parliament</title>
     <link>https://filipvanlaenen.github.io/walloon_polls</link>
     <description>All Registered Polls for the Walloon Parliament</description>
-    <pubDate>Fri, 18 Sep 2026 22:56:03 +0200</pubDate>
+    <pubDate>Tue, 24 Nov 2026 21:30:30 +0100</pubDate>
+    <item>
+      <title>Opinion Poll by Dedicated for LN24, 5–16 November 2026 – Seat Projections for the Parties</title>
+      <link>https://filipvanlaenen.github.io/walloon_polls/2026-11-16-Dedicated.html#seats</link>
+      <description>&lt;ul&gt;&lt;li&gt;Parti du Travail de Belgique: 12–18 seats&lt;/li&gt;&lt;li&gt;Parti Socialiste: 20–27 seats&lt;/li&gt;&lt;li&gt;Les Engagés: 11–15 seats&lt;/li&gt;&lt;li&gt;Chez Nous: 0–3 seats&lt;/li&gt;&lt;li&gt;DéFI: 0 seats&lt;/li&gt;&lt;li&gt;Mouvement Réformateur: 13–20 seats&lt;/li&gt;&lt;li&gt;Ecolo: 3–8 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/walloon_polls/2026-11-16-Dedicated-seats.png"
+        length="205866"
+        type="image/png"/>
+      <pubDate>Tue, 24 Nov 2026 21:30:30 +0100</pubDate>
+      <dc:date>2026-11-24T21:30:30.425599+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Dedicated for LN24, 5–16 November 2026 – Seat Projections for a Selection of Coalitions</title>
+      <link>https://filipvanlaenen.github.io/walloon_polls/2026-11-16-Dedicated.html#coalitions</link>
+      <description>TBD</description>
+      <enclosure url="https://filipvanlaenen.github.io/walloon_polls/2026-11-16-Dedicated-coalitions-seats.png"
+        length="357935"
+        type="image/png"/>
+      <pubDate>Tue, 24 Nov 2026 21:30:30 +0100</pubDate>
+      <dc:date>2026-11-24T21:30:30.425599+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Dedicated for LN24, 5–16 November 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/walloon_polls/2026-11-16-Dedicated.html</link>
+      <description>&lt;ul&gt;&lt;li&gt;Parti du Travail de Belgique: 15.3–21.5%&lt;/li&gt;&lt;li&gt;Parti Socialiste: 23.7–30.8%&lt;/li&gt;&lt;li&gt;Les Engagés: 13.3–19.2%&lt;/li&gt;&lt;li&gt;Chez Nous: 1.8–4.5%&lt;/li&gt;&lt;li&gt;DéFI: 1.7–4.3%&lt;/li&gt;&lt;li&gt;Mouvement Réformateur: 16.1–22.4%&lt;/li&gt;&lt;li&gt;Ecolo: 6.2–10.7%&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/walloon_polls/2026-11-16-Dedicated.png"
+        length="253153"
+        type="image/png"/>
+      <pubDate>Tue, 24 Nov 2026 21:30:30 +0100</pubDate>
+      <dc:date>2026-11-24T21:30:30.425599+01:00</dc:date>
+    </item>
     <item>
       <title>Opinion Poll by Ipsos for Het Laatste Nieuws, Le Soir, RTL TVi and VTM, 8–15 September 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/walloon_polls/2026-09-15-Ipsos.html#seats</link>
@@ -159,6 +189,6 @@
       <pubDate>Tue, 20 Jan 2026 22:11:22 +0100</pubDate>
       <dc:date>2026-01-20T22:11:22.133924+01:00</dc:date>
     </item>
-    <dc:date>2026-09-18T22:56:03.537784+02:00</dc:date>
+    <dc:date>2026-11-24T21:30:30.425599+01:00</dc:date>
   </channel>
 </rss>
