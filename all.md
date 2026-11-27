@@ -5,6 +5,7 @@ The table below lists all polls registered and analyzed so far.
 | Period     | Polling firm/Commissioner(s) | MR | PS | LE | PTB | ECOLO | CN | DÉFI | CC | RMC |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 29.6% <br> 26 | 23.2% <br> 19 | 20.6% <br> 17 | 12.1% <br> 8 | 7.0% <br> 5 | 2.8% <br> 0 | 2.7% <br> 0 | 1.6% <br> 0 | 0.3% <br> 0 |
+| [5–16 November 2026](2026-11-16-Dedicated.html) | Dedicated <br> LN24 | 16–22% <br> 13–20 | 24–31% <br> 20–27 | 13–19% <br> 11–15 | 15–22% <br> 12–18 | 6–11% <br> 3–8 | 2–5% <br> 0–3 | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A |
 | [8–15 September 2026](2026-09-15-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 18–23% <br> 13–19 | 26–32% <br> 21–26 | 15–20% <br> 12–15 | 17–21% <br> 13–16 | 7–11% <br> 4–8 | 2–4% <br> 0–2 | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A |
 | [1–9 June 2026](2026-06-09-Ipsos.html) | Ipsos <br> Het Laatste Nieuws, Le Soir, RTL TVi and VTM | 18–23% <br> 13–19 | 26–32% <br> 21–27 | 18–23% <br> 15–20 | 15–19% <br> 11–15 | 7–10% <br> 3–7 | 2–4% <br> 0–2 | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A |
 | [9 March–5 April 2026](2026-04-05-BpactandUniversiteitAntwerpenULB.html) | Bpact and Universiteit Antwerpen & ULB <br> De Standaard, RTBF and VRT | 19–23% <br> 16–20 | 23–27% <br> 19–23 | 17–20% <br> 14–18 | 18–22% <br> 14–18 | 5–8% <br> 1–5 | 2–4% <br> 0–2 | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A |
